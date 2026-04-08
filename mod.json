@@ -1,0 +1,17 @@
+{
+	"geode": "5.5.3",
+	"gd": {
+		"win": "2.2081",
+		"android": "2.2081",
+		"mac": "2.2081",
+		"ios": "2.2081"
+	},
+	"id": "alphy.speed-typer-the-speeder",
+	"name": "speed typer the speeder",
+	"version": "v1.0.0",
+	"developer": "alphy",
+	"description": "made gemini vomit up some slop code, lack of functionality is intended to ensure that the stupid ai produces remotely working code enjoy your speed typing practice",
+	"dependencies": {
+		"geode.node-ids": ">=v1.20.0"
+	}
+}
